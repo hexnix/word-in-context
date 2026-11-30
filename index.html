@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word in context</title>
+<meta name="description" content="Tap a word in a sentence and Claude explains what it means right there.">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<main>
+  <h1>Word in context</h1>
+  <p class="sub">Paste a sentence, tap a word or phrase, and get what it means <em>in that sentence</em>.</p>
+
+  <label for="sentence">Sentence</label>
+  <textarea id="sentence" rows="3">The new policy is a band-aid; it won't stave off the crisis for long.</textarea>
+
+  <p class="hint">Tap a word. Tap a second word to pick the phrase between them.</p>
+  <div id="words" class="words"></div>
+
+  <button id="go" class="go" disabled>Explain</button>
+  <section id="out" aria-live="polite"></section>
+
+  <details class="keybox">
+    <summary>Your Anthropic API key</summary>
+    <input id="key" type="password" autocomplete="off" placeholder="sk-ant-…">
+    <p class="hint">Kept only in this browser and sent only to Anthropic. Get one at console.anthropic.com.</p>
+  </details>
+</main>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
